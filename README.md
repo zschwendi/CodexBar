@@ -255,4 +255,9 @@ CLI install:
 Inspired by [ccusage](https://github.com/ryoppippi/ccusage) (MIT), specifically the cost usage tracking.
 
 ## License
+
+Zach Schwendiman's new original contributions in this repository use the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE-MITNC). Upstream material keeps its existing terms.
+
+**Upstream license**
+
 MIT • Peter Steinberger ([steipete](https://twitter.com/steipete))
